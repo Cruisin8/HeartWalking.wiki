@@ -10,11 +10,14 @@ git clone https://github.com/Cruisin8/HeartWalking.git
 ## 拉取/更新代码
 git pull origin main
 
-## 提交代码至缓存区
+## 添加代码至缓存区
 git add .
 
+## 提交代码
+git commit -m"提交时要写的备注"
+
 ## 上传
-git push origin main
+git push -u origin main
 
 
 # 3.其他命令：
